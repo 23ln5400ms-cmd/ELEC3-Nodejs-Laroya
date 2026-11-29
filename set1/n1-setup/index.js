@@ -1,0 +1,19 @@
+/*
+Name: Heart C. Laroya
+Section: IV-BSIT-B
+Activity: N1 - Node.js Project Setup
+Date: November 23, 2026
+*/
+
+console.log("======================================");
+console.log("          N1 PROJECT SETUP            ");
+console.log("======================================");
+
+console.log("Project Name: N1 Setup");
+console.log("Heart c. Laroya");
+console.log("Section: IV-BSIT-B");
+console.log("Node.js Version: " + process.version);
+
+console.log("--------------------------------------");
+console.log("Project initialized!");
+console.log("======================================");
